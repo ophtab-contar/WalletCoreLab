@@ -1,2 +1,45 @@
+<!-- fallback_WalletCoreLab_20261227223114_57531 -->
+
 # WalletCoreLab
+
 Digital Financial Framework utilizing decentralized-transaction-processing and smart-contract-execution within a modular architecture infrastructure.
+
+WalletCoreLab is aimed at developers who need a straightforward, dependable solution.
+
+**Highlights**
+
+- Digital Financial Framework utilizing decentralized-transaction-processing
+- and smart-contract-execution within a modular
+- architecture infrastructure
+
+## Key Features
+
+- Digital Financial Framework utilizing decentralized-transaction-processing
+- and smart-contract-execution within a modular
+- architecture infrastructure
+
+## Technology Stack
+
+- python
+- Standard library, minimal dependencies
+- unittest/pytest
+
+## Installation
+
+1. Clone the repository: `git clone https://github.com/mariocollet/WalletCoreLab.git`
+2. Install required dependencies: `pip install -r requirements.txt`
+
+## Configuration
+
+To configure WalletCoreLab, modify the settings in the configuration file. Options include:
+- **DEBUG**: Enable or disable debug mode.
+- **ALLOWED_HOSTS**: Set allowed hostnames.
+- **DATABASES**: Configure database settings.
+
+## Contributing
+
+Contributions are welcome. Open an issue for bugs or feature requests, or submit a pull request with your changes.
+
+## License
+
+Released under the MIT License — see the [LICENSE](https://github.com/mariocollet/WalletCoreLab/blob/main/LICENSE) file.
